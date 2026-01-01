@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Ridho 💙</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Poppins;}
+body{
+height:100vh;
+background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+overflow:hidden;
+color:white;
+}
+.particles span{
+position:absolute;
+font-size:24px;
+animation:float 12s linear infinite;
+opacity:0.7;
+}
+@keyframes float{
+from{transform:translateY(110vh);}
+to{transform:translateY(-10vh);}
+}
+.slide{
+position:absolute;
+width:100%;
+height:100%;
+display:flex;
+justify-content:center;
+align-items:center;
+opacity:0;
+pointer-events:none;
+transition:1s;
+padding:20px;
+}
+.slide.active{opacity:1;pointer-events:auto;}
+.card{
+background:rgba(0,0,0,0.6);
+padding:30px;
+border-radius:20px;
+text-align:center;
+width:100%;
+max-width:420px;
+animation:fadeUp 1.5s;
+}
+@keyframes fadeUp{
+from{opacity:0; transform:translateY(50px);}
+to{opacity:1; transform:translateY(0);}
+}
+h1{color:#1abc9c;font-size:26px;}
+p{margin-top:15px;font-size:14px;line-height:1.7;}
+.btn{
+margin-top:15px;
+padding:12px 30px;
+background:#1abc9c;
+border:none;
+border-radius:30px;
+font-size:16px;
+cursor:pointer;
+animation:pulse 1.5s infinite;
+}
+@keyframes pulse{
+0%{transform:scale(1);}
+50%{transform:scale(1.1);}
+100%{transform:scale(1);}
+}
+input{
+width:60px;padding:12px;border-radius:10px;border:none;text-align:center;font-size:18px;margin:8px;
+}
+.gallery img{
+width:100%;
+border-radius:15px;
+margin-top:10px;
+box-shadow:0 0 20px black;
+animation:zoom 2s infinite alternate;
+}
+@keyframes zoom{
+from{transform:scale(1);}
+to{transform:scale(1.05);}
+}
+.glow{
+animation:glow 2s infinite alternate;
+}
+@keyframes glow{
+from{text-shadow:0 0 10px #1abc9c;}
+to{text-shadow:0 0 30px #1abc9c;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="particles">
+<span style="left:10%;animation-delay:0s;">🎵</span>
+<span style="left:30%;animation-delay:2s;">🎸</span>
+<span style="left:50%;animation-delay:4s;">🎹</span>
+<span style="left:70%;animation-delay:6s;">🎶</span>
+<span style="left:90%;animation-delay:8s;">🎷</span>
+</div>
+
+<!-- Slide 1 -->
+<div class="slide active">
+<div class="card">
+<h1 class="glow">🔐 Secret Access</h1>
+<p>Masukkan kode rahasia</p>
+<input id="c1" type="tel" inputmode="numeric" maxlength="2" placeholder="••">
+<input id="c2" type="tel" inputmode="numeric" maxlength="2" placeholder="••">
+<input id="c3" type="tel" inputmode="numeric" maxlength="2" placeholder="••">
+<button class="btn" onclick="checkCode()">Unlock 💙</button>
+<p id="error" style="color:red;"></p>
+</div>
+</div>
+
+<!-- Slide 2 -->
+<div class="slide">
+<div class="card">
+<h1>🎂 Happy 19th Birthday</h1>
+<p> 💙  Selamat ulang tahun, sayangku.
+Di hari istimewa ini, aku ingin kamu tahu kalau kehadiranmu di hidupku adalah hadiah paling indah yang pernah aku terima.
+Kamu bukan hanya seseorang yang aku cintai, tapi juga rumah tempat hatiku selalu ingin pulang. Setiap senyummu, setiap kata yang kamu ucapkan, 
+dan setiap caramu memperlakukan aku dengan lembut membuat dunia terasa lebih hangat. </p>
+<button class="btn" onclick="next()">Next →</button>
+<button class="btn" onclick="back()">← Back</button>
+</div>
+</div>
+
+<!-- Slide 3 -->
+<div class="slide">
+<div class="card">
+<h1>✨ Doaku</h1>
+<p> aku berharap kamu selalu menjadi sosok yang selalu put kenal, selalu menjadi rumah bagi hidup put,
+    semoga semua mimpi serta harapanmu menjadi kenyataan, diberikan kesehatan, kekuatan dan kebahagiaan dalam setiap langkahmu.
+    Jangan pernah ragu pada dirimu sendiri, karena bagi put, kamu adalah sosok yang luar biasa, bahkan saat kamu merasa sedang tidak baik-baik saja.
+    Terima kasih sudah menjadi bagian terindah dalam hidup mput. Terima kasih sudah memilih untuk bertahan, mencintai, dan berproses bersama put. 
+    Mput mungkin tidak sempurna, tapi satu hal yang pasti cinta dan sayang pada Ido selalu tulus dan akan terus tumbuh seiring waktu. 
+    Mput ingin merayakan banyak ulang tahun ido lagi di masa depan, dengan tawa, cerita, dan kenangan yang lebih indah dari hari ini.
+</p>
+<button class="btn" onclick="next()">Next →</button>
+<button class="btn" onclick="back()">← Back</button>
+</div>
+</div>
+
+<!-- GIMMICK -->
+<div class="slide">
+<div class="card">
+<h1>😆 sesuatu</h1>
+<p>
+Selamat! Kamu berhasil sampai di sini 😆  
+Artinya kamu resmi dapat gelar  
+“Pacar tersayang sedunia” 💙  
+
+Tekan tombol di bawah untuk menerima  
+ciuman virtual avv😘
+</p>
+<button class="btn" onclick="alert('MUAAACH LOFYU SOMUCH💙')">Tap Me</button>
+<button class="btn" onclick="next()">Next</button>
+<button class="btn" onclick="back()">Back</button>
+</div>
+</div>
+
+<!-- Slide 5 -->
+<div class="slide">
+<div class="card">
+<h1 class="glow">I Love You Ido sayangku Cintaku 💙</h1>
+<p>Selamat ulang tahun yang ke-19 🎉</p>
+<button class="btn" onclick="back()">← Back</button>
+</div>
+</div>
+
+<script>
+let current=0;
+let slides=document.querySelectorAll(".slide");
+
+function next(){
+slides[current].classList.remove("active");
+current++;
+slides[current].classList.add("active");
+}
+
+function back(){
+slides[current].classList.remove("active");
+current--;
+slides[current].classList.add("active");
+}
+
+function checkCode(){
+let a=c1.value.trim(), b=c2.value.trim(), c=c3.value.trim();
+if(a==="02" && b==="01" && c==="07"){
+error.innerText="";
+next();
+}else{
+error.innerText="Kode salah 😢";
+}
+}
+</script>
+
+</body>
+</html>         
+
+
+
+
+
+
+
+
+
+
+
+
+
+
